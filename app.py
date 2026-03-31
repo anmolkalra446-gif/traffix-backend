@@ -1,9 +1,11 @@
 from flask import Flask, request, jsonify
+from flask_cors import CORS
 import requests
 from bs4 import BeautifulSoup
 import time
 
 app = Flask(__name__)
+CORS(app)
 
 API_KEY = '2c0efd9630123e7609db1a6ab47af531'
 
